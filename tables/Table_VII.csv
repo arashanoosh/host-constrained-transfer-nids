@@ -1,0 +1,17 @@
+"# Table VII. Detection performance on the test split before any attack, mean ± SD over ten seeds (%). The test split is 20% of each per-seed sample (Table II); recall is computed on attack flows and the false positive rate (FPR) on benign flows."
+Dataset,Model,F1,Recall,FPR
+UNSW-NB15,XGBoost,95.0 ± 0.6,95.9 ± 1.0,0.3 ± 0.0
+UNSW-NB15,Random Forest,95.2 ± 0.7,96.4 ± 1.1,0.3 ± 0.0
+UNSW-NB15,MLP,91.1 ± 1.5,99.5 ± 0.4,1.0 ± 0.2
+UNSW-NB15,1D-CNN,86.4 ± 2.2,98.0 ± 2.1,1.5 ± 0.2
+UNSW-NB15,Autoencoder,29.8 ± 8.5,21.2 ± 7.0,1.0 ± 0.1
+CIC-IDS2018,XGBoost,93.5 ± 0.3,88.2 ± 0.5,0.2 ± 0.1
+CIC-IDS2018,Random Forest,91.6 ± 0.3,88.9 ± 0.4,2.1 ± 0.2
+CIC-IDS2018,MLP,92.6 ± 0.2,87.1 ± 0.5,0.4 ± 0.1
+CIC-IDS2018,1D-CNN,90.3 ± 1.0,86.0 ± 0.9,1.8 ± 0.8
+CIC-IDS2018,Autoencoder,32.2 ± 18.5,21.2 ± 14.8,1.0 ± 0.2
+ToN-IoT,XGBoost,97.7 ± 0.2,97.8 ± 0.2,1.0 ± 0.1
+ToN-IoT,Random Forest,97.5 ± 0.2,97.4 ± 0.2,1.0 ± 0.1
+ToN-IoT,MLP,94.9 ± 0.5,96.8 ± 0.3,3.1 ± 0.4
+ToN-IoT,1D-CNN,90.3 ± 0.7,95.0 ± 0.8,6.5 ± 0.7
+ToN-IoT,Autoencoder,5.3 ± 2.2,2.8 ± 1.2,1.0 ± 0.2

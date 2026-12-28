@@ -1,0 +1,10 @@
+"# Table VIII. Evasion within a dataset (K1) and across datasets (K2) for each attack setting, mean ± SD over ten seeds (%), averaged over all supervised surrogate–target pairs. *P2 evasion*: share of flows detected by both models (*A*~t~ ∩ *A*~s~) that both label benign after the attack. *White-box*: P2 for MLP→MLP and 1D-CNN→1D-CNN (same model). *Surrogate success*: share of *A*~t~ ∩ *A*~s~ that fools the surrogate. *Conditional transfer*: share of surrogate successes that also evade the target, pooled within each seed. Each K1 value rests on 120 attacked flows per target model, dataset and seed."
+Attack setting,K1 P2 evasion,K1 white-box,K1 surrogate success,K1 conditional transfer,K2 P2 evasion,K2 conditional transfer
+"Host actions, ε = 0.2",6.5 ± 1.5,10.8 ± 2.5,9.8 ± 2.0,66.1 ± 8.5,1.5 ± 0.9,6.5 ± 3.7
+"Host actions, ε = 0.5",12.2 ± 1.3,21.1 ± 4.0,19.4 ± 2.5,63.4 ± 6.4,2.2 ± 1.0,7.4 ± 3.4
+"Host actions, ε = 1.0",17.7 ± 1.8,29.6 ± 3.6,27.9 ± 3.8,63.6 ± 3.4,3.0 ± 1.0,8.7 ± 2.8
+"Host actions, ε = 2.0",22.5 ± 2.6,37.5 ± 6.0,36.0 ± 4.9,62.8 ± 4.1,5.1 ± 1.5,12.7 ± 3.6
+"Feature-space PGD, *L*~∞~ = 0.05",69.6 ± 2.5,81.8 ± 2.1,82.0 ± 1.7,84.8 ± 1.7,50.1 ± 2.7,57.2 ± 3.2
+"Feature-space PGD, *L*~∞~ = 0.10",91.3 ± 1.1,97.9 ± 1.4,98.0 ± 1.3,93.2 ± 0.9,65.6 ± 2.7,68.7 ± 3.2
+"Feature-space PGD, *L*~∞~ = 0.20",96.9 ± 0.7,99.8 ± 0.3,99.8 ± 0.1,97.0 ± 0.7,77.2 ± 2.9,79.1 ± 3.6
+"Feature-space PGD, unbounded [0, 1]",97.3 ± 1.1,100.0 ± 0.0,100.0 ± 0.0,97.3 ± 1.1,81.9 ± 2.3,83.1 ± 2.6

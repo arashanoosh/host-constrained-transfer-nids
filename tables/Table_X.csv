@@ -1,0 +1,5 @@
+"# Table X. P2 evasion within a dataset at ε = 1.0, by surrogate (rows) and target (columns), mean ± SD over ten seeds (%). Each cell averages three datasets; each dataset contributes 120 attacked flows per seed. Shading darkens with the mean. Diagonal cells (same model) are white-box. Other budgets are in Table A1."
+Surrogate \ Target,XGBoost,RF,MLP,1D-CNN
+MLP,9.6 ± 4.0,34.0 ± 3.4,39.8 ± 5.2,9.1 ± 3.1
+1D-CNN,5.3 ± 2.5,14.6 ± 3.2,11.4 ± 2.7,19.5 ± 3.0
+Ensemble,8.1 ± 3.4,21.8 ± 4.6,23.6 ± 6.1,15.1 ± 3.2

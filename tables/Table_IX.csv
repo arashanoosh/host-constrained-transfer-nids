@@ -1,0 +1,8 @@
+"# Table IX. White-box success (P2 evasion when surrogate and target are the same model) by dataset and budget, mean ± SD over ten seeds (%), 120 attacked flows per dataset, model and seed."
+Dataset,Model,ε = 0.2,ε = 0.5,ε = 1.0,ε = 2.0,PGD *L*~∞~ = 0.05
+UNSW-NB15,MLP,0.6 ± 0.9,0.9 ± 1.1,1.3 ± 1.5,1.9 ± 1.8,77.4 ± 5.3
+UNSW-NB15,1D-CNN,3.1 ± 3.3,4.9 ± 4.7,7.3 ± 5.5,12.5 ± 9.3,67.8 ± 12.7
+CIC-IDS2018,MLP,10.8 ± 8.2,52.8 ± 17.3,81.8 ± 8.6,93.6 ± 5.0,93.7 ± 4.8
+CIC-IDS2018,1D-CNN,11.8 ± 7.9,20.0 ± 8.7,23.7 ± 6.4,33.3 ± 10.2,59.6 ± 11.4
+ToN-IoT,MLP,19.1 ± 5.4,24.9 ± 6.2,36.2 ± 10.2,50.3 ± 13.9,99.8 ± 0.8
+ToN-IoT,1D-CNN,19.6 ± 6.9,22.9 ± 6.2,27.4 ± 6.7,33.4 ± 7.4,92.8 ± 5.1

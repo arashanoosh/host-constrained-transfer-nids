@@ -1,0 +1,7 @@
+# Table III. Detector families and configurations.
+Family,Model,Configuration,Differentiable,Role
+Tree ensemble,XGBoost,"300 trees, max depth 6, learning rate 0.1, subsample 0.8, column subsample 0.8, histogram tree method",No,Target
+Tree ensemble,Random Forest (RF),"150 trees, class weights balanced per bootstrap sample",No,Target
+Neural,Multilayer perceptron (MLP),"Hidden layers 256–128–64, ReLU, dropout 0.1, class weighting, early stopping on validation F1 (at most 12 epochs)",Yes,Surrogate and target
+Neural,One-dimensional convolutional network (1D-CNN),"Two Conv1d layers (32 and 64 channels, kernel 3), adaptive max pooling, fully connected output, class weighting",Yes,Surrogate and target
+Anomaly-based,Autoencoder,Trained on benign training flows only; threshold at the 99th percentile of benign validation reconstruction error,Yes,Clean evaluation only

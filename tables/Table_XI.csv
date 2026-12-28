@@ -1,0 +1,12 @@
+"# Table XI. Conditional transfer within a dataset, mean ± SD over ten seeds (%): share of flows that fool the surrogate and also evade the target. White-box pairs (100%) are omitted. ε = 0.2 is omitted because few flows fool the surrogate at that budget, making the ratio unstable across seeds (e.g. MLP→XGBoost: 38.3 ± 19.2). Summed over seeds, datasets and supervised surrogate–target pairs, the denominators (surrogate successes) number 4,173 at ε = 0.2, 8,261 at ε = 0.5, 11,912 at ε = 1.0 and 15,339 at ε = 2.0; per-cell counts are in the released records file."
+Surrogate → Target,ε = 0.5,ε = 1.0,ε = 2.0
+MLP → XGBoost,19.9 ± 9.5,23.7 ± 10.2,24.5 ± 15.8
+MLP → RF,84.4 ± 11.1,86.3 ± 7.8,78.3 ± 9.1
+MLP → 1D-CNN,29.4 ± 14.4,23.7 ± 8.8,23.8 ± 8.6
+1D-CNN → XGBoost,26.2 ± 19.3,28.2 ± 16.0,28.8 ± 11.0
+1D-CNN → RF,77.5 ± 14.2,77.4 ± 10.2,77.9 ± 9.6
+1D-CNN → MLP,61.7 ± 15.1,61.9 ± 12.3,62.9 ± 14.8
+Ensemble → XGBoost,26.7 ± 14.0,31.6 ± 11.7,31.9 ± 15.2
+Ensemble → RF,84.4 ± 15.1,90.7 ± 6.4,91.8 ± 7.5
+Ensemble → MLP,91.0 ± 8.3,93.9 ± 5.3,95.2 ± 3.0
+Ensemble → 1D-CNN,71.8 ± 20.8,63.6 ± 19.1,57.4 ± 7.9

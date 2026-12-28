@@ -1,0 +1,5 @@
+"# Table XIII. Surrogate coverage |*A*~t~ ∩ *A*~s~| / |*A*~t~| for the four supervised targets, mean ± SD over ten seeds (%). Rows: dataset the surrogate is trained on; columns: dataset the target is trained on. Each cell pools 4 targets × 3 surrogates × 10 seeds with 120 attacked flows each (|*A*~t~| = 14,400); the number of flows in *A*~t~ ∩ *A*~s~ is given in brackets. Coverage depends only on the original flows and the surrogate, so it is the same for every attack setting."
+Surrogate data \ Target data,UNSW-NB15,CIC-IDS2018,ToN-IoT
+UNSW-NB15,"99.4 ± 0.5 [14,316]","21.5 ± 11.7 [3,098]","28.1 ± 9.6 [4,041]"
+CIC-IDS2018,"13.1 ± 3.7 [1,888]","98.7 ± 0.4 [14,214]","32.7 ± 3.8 [4,714]"
+ToN-IoT,"70.2 ± 4.7 [10,105]","48.1 ± 6.6 [6,927]","98.1 ± 0.5 [14,129]"

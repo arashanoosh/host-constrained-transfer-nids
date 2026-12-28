@@ -1,0 +1,8 @@
+# Table IV. Feature reconstruction Φ: how each feature group changes under host action *a*.
+Feature group,Features,Update under *a*
+Client volume,"IN_BYTES, IN_PKTS",Bytes increase by the padding plus the sizes of the added packets (Δ*b* + Σ~k~ *s*~k~ Δ*p*~k~); packets increase by Σ~k~ Δ*p*~k~
+Timing,"FLOW_DURATION_MILLISECONDS, DURATION_IN",Increase by Δ*t*; DURATION_OUT is unchanged
+Rates,"SRC_TO_DST_AVG_THROUGHPUT, SRC_TO_DST_SECOND_BYTES",Scaled by the byte ratio and the duration ratio (formulas in the text); an approximation of the exporter's definitions
+Packet lengths,"MIN_IP_PKT_LEN, MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, LONGEST_FLOW_PKT","Padding is spread evenly over the existing client packets and raises the maximum by Δ*b*/*p*; an added packet of size *s*~k~ moves the maximum up, or the minimum down, by the fraction tanh(Δ*p*~k~) of the gap to *s*~k~; maxima are capped at max(current maximum, 1,500 bytes)"
+Size histogram,Five packet-size bin counts,Each added packet increments its bin
+Held fixed,"Server-to-client counters, PROTOCOL, L7_PROTO, L4_DST_PORT, TCP flags, retransmissions, DNS and FTP fields",Unchanged

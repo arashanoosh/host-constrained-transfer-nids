@@ -1,0 +1,13 @@
+"# Table XVIII. 95% confidence intervals for headline quantities: *t*-based across seeds and two-level bootstrap over seeds and attacked flows (*B* = 2,000). Means over ten seeds (%)."
+Quantity,Mean,*t*-based CI,Bootstrap CI
+"K1 P2, host actions ε = 0.2",6.5,5.4–7.5,5.4–7.4
+"K1 P2, host actions ε = 1.0",17.7,16.4–18.9,16.5–19.0
+"K1 P2, host actions ε = 2.0",22.5,20.6–24.4,20.9–24.3
+"K1 P2, feature-space PGD *L*~∞~ = 0.05",69.6,67.8–71.4,68.0–71.2
+"K1 conditional transfer, ε = 1.0",63.6,61.1–66.0,61.1–66.0
+"K2 conditional transfer, ε = 1.0",8.7,6.7–10.8,6.8–10.8
+K1 coverage,98.7,98.6–98.9,98.5–99.0
+K2 coverage,35.6,32.6–38.6,33.0–38.2
+"RF − XGBoost, MLP surrogate, ε = 0.2",5.0,2.1–7.9,2.1–7.8
+"RF − XGBoost, MLP surrogate, ε = 1.0",24.4,21.1–27.7,20.8–27.7
+"RF − XGBoost, 1D-CNN surrogate, ε = 1.0",9.3,6.4–12.3,6.4–12.2

@@ -1,0 +1,4 @@
+# Table V. Attacks.
+Attack,Access,Perturbation,Purpose
+Action-space CPGD,Surrogate gradients through Φ and the scaler,"Host actions within 𝒜(*x*), ε ∈ {0.2, 0.5, 1.0, 2.0}",Main attack for RQ1 and RQ2
+Feature-space PGD [2],Surrogate gradients,"All 38 scaled features, *L*~∞~ ∈ {0.05, 0.10, 0.20}, plus an unbounded variant clipped to [0, 1]",Reference for the threat model of most prior work

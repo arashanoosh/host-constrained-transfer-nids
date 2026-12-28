@@ -1,0 +1,5 @@
+"# Table II. Datasets and per-seed sample sizes (seed 42). Each sample is split 60/20/20 into training, validation and test sets."
+Dataset,Original source,Environment,Attack families (examples),Sampled flows,Benign,Attack
+NF-UNSW-NB15-v2,UNSW-NB15 [26],Synthetic enterprise traffic (IXIA PerfectStorm),"Exploits, fuzzers, DoS, reconnaissance","47,266","45,000","2,266"
+NF-CSE-CIC-IDS2018-v2,CSE-CIC-IDS2018 [27],Emulated organisation on AWS,"DoS/DDoS, brute force, web attacks, botnet","63,153","45,000","18,153"
+NF-ToN-IoT-v2,ToN-IoT [28],IoT and IIoT testbed,"Scanning, DoS/DDoS, injection, XSS, password","63,915","45,000","18,915"

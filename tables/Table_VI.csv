@@ -1,0 +1,8 @@
+# Table VI. Attack configuration and experiment size.
+Item,Value
+Host-action budget,"ε ∈ {0.2, 0.5, 1.0, 2.0}; δ~b~ = 64 bytes, δ~p~ = 1 packet, δ~t~ = 10 ms"
+Action-space CPGD,"100 iterations; signed-gradient step 0.1 × bound for Δ*b* and Δ*t*, 0.05 × packet bound for each Δ*p*~k~; zero initialisation, no restarts; projection onto 𝒜(*x*) after each step; actions rounded to integers, projected again and Φ recomputed at the end"
+Feature-space PGD,"*L*~∞~ ∈ {0.05, 0.10, 0.20}: 50 iterations, signed-gradient step *L*~∞~/10; unbounded variant: box [0, 1], 50 iterations, step 0.03"
+"Attacked flows per target dataset, target model and seed",120 randomly chosen malicious test flows detected by the target (fewer for the autoencoder: 23–120)
+Cells per attack setting and seed,"135 = 5 targets × 3 surrogates × 3 target datasets × 3 surrogate datasets; 108 of these have a supervised target, the remaining 27 the autoencoder"
+Records,"10,800 = 135 cells × 8 attack settings × 10 seeds, of which 8,640 have a supervised target and are analysed; the 2,160 autoencoder records are excluded"

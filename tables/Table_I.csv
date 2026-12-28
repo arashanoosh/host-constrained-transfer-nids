@@ -1,0 +1,10 @@
+"# Table I. Scope of related studies on adversarial transferability against ML-NIDS. ""—"" means the aspect is not reported in the sources we reviewed (abstracts and, where available, full texts)."
+Study,Cross-model transfer,Cross-dataset transfer (shared schema),Perturbation constraints,"Separates coverage, surrogate success and conditional transfer",Datasets
+Zhang et al. (ETA) [8],Yes: neural and tree/ensemble models,No: surrogate and target from the same dataset family,Traffic-space constraints,—,"CIC-IDS2017 subsets, Kitsune subsets, lab testbed"
+Alhussien et al. [9],Yes: white-box and black-box settings,—,Dependency and distribution-preserving constraints,—,Two IDS datasets
+Alatawi [10],"Yes: one feed-forward surrogate, 14 targets",No,None: normalised feature space,—,NF-UQ-NIDS
+Ennaji et al. [11],"Partly: MLP surrogate, RF target",No,Validity constraints and a feasibility score,—,CSE-CIC-IDS2018
+Grini et al. [31],"Yes: MLP surrogate, several ML and DL targets",—,Numerical and categorical domain constraints,—,IoT NIDS data
+Debicha et al. [32],"Yes: several ML-based NIDS, including an ensemble",—,—,—,—
+Verkerken et al. [5],"Partly: five model families, not framed as adversarial transfer","Partly: trained on CIC-IDS2017/2018, tested on host-space traffic",Host-space perturbations,—,"CIC-IDS2017, CIC-IDS2018, smart-home network"
+This work,"Yes: 3 surrogates, 4 target families",Yes: 3 datasets with a shared schema,Host actions with approximate feature reconstruction,Yes,"NF-UNSW-NB15-v2, NF-CSE-CIC-IDS2018-v2, NF-ToN-IoT-v2"

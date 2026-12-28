@@ -1,0 +1,14 @@
+"# Table XVI. Clean detection performance on the full test set and on the test set without exact duplicates, mean ± SD over ten seeds (%). De-duplicated test sets per seed: about 4,620 flows with 346 attacks (UNSW-NB15), 8,230 with 1,870 attacks (CIC-IDS2018) and 5,920 with 2,770 attacks (ToN-IoT)."
+Dataset,Model,"F1, full","F1, de-duplicated","FPR, full","FPR, de-duplicated"
+UNSW-NB15,XGBoost,95.0 ± 0.6,93.4 ± 0.7,0.3 ± 0.0,0.6 ± 0.1
+UNSW-NB15,Random Forest,95.2 ± 0.7,93.6 ± 0.8,0.3 ± 0.0,0.7 ± 0.1
+UNSW-NB15,MLP,91.1 ± 1.5,88.7 ± 1.7,1.0 ± 0.2,2.0 ± 0.3
+UNSW-NB15,1D-CNN,86.4 ± 2.2,85.0 ± 2.4,1.5 ± 0.2,2.6 ± 0.4
+CIC-IDS2018,XGBoost,93.5 ± 0.3,87.7 ± 0.7,0.2 ± 0.1,0.2 ± 0.1
+CIC-IDS2018,Random Forest,91.6 ± 0.3,84.1 ± 0.6,2.1 ± 0.2,2.8 ± 0.3
+CIC-IDS2018,MLP,92.6 ± 0.2,86.9 ± 0.6,0.4 ± 0.1,0.4 ± 0.1
+CIC-IDS2018,1D-CNN,90.3 ± 1.0,84.5 ± 1.7,1.8 ± 0.8,1.9 ± 1.0
+ToN-IoT,XGBoost,97.7 ± 0.2,97.0 ± 0.2,1.0 ± 0.1,2.9 ± 0.2
+ToN-IoT,Random Forest,97.5 ± 0.2,96.6 ± 0.2,1.0 ± 0.1,2.8 ± 0.3
+ToN-IoT,MLP,94.9 ± 0.5,94.1 ± 0.5,3.1 ± 0.4,7.4 ± 0.7
+ToN-IoT,1D-CNN,90.3 ± 0.7,89.6 ± 0.7,6.5 ± 0.7,14.3 ± 1.4

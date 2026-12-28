@@ -1,0 +1,14 @@
+"# Table A3. Ensemble surrogate objectives within a dataset (K1), mean ± SD over ten seeds, three datasets and four supervised targets (%). *Averaged logits*: loss on the mean of the two members' logits (used in the main experiments); *averaged losses*: mean of the two members' losses; *averaged probabilities*: loss on the logit of the mean probability."
+ε,Objective,Surrogate success,P2 evasion (mean over targets),Conditional transfer
+0.2,Averaged logits,8.2 ± 3.0,5.6 ± 2.3,64.3 ± 15.0
+0.2,Averaged losses,8.8 ± 2.5,6.0 ± 1.4,67.6 ± 13.3
+0.2,Averaged probabilities,8.0 ± 2.5,5.6 ± 1.6,65.6 ± 12.9
+0.5,Averaged logits,16.6 ± 1.9,11.2 ± 1.6,66.2 ± 9.8
+0.5,Averaged losses,16.3 ± 1.6,11.2 ± 1.6,67.7 ± 8.0
+0.5,Averaged probabilities,16.1 ± 2.1,11.2 ± 1.6,68.8 ± 9.0
+1.0,Averaged logits,24.6 ± 5.5,16.7 ± 2.8,67.1 ± 8.9
+1.0,Averaged losses,25.0 ± 4.4,17.3 ± 2.4,67.9 ± 8.0
+1.0,Averaged probabilities,24.2 ± 5.3,16.6 ± 3.0,67.6 ± 8.6
+2.0,Averaged logits,33.7 ± 5.3,22.7 ± 3.1,62.0 ± 5.9
+2.0,Averaged losses,33.3 ± 5.1,22.9 ± 3.6,64.2 ± 6.2
+2.0,Averaged probabilities,33.1 ± 5.5,22.6 ± 3.8,63.2 ± 5.4

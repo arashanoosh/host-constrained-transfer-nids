@@ -1,0 +1,14 @@
+"# Table XVII. Transfer metrics on all attacked flows and on attacked flows without exact duplicates, mean ± SD over ten seeds (%). P2 and conditional transfer are defined as in Table VIII; the last row is the Random Forest minus XGBoost difference in within-dataset P2 for an MLP surrogate."
+Quantity,Attack setting,All flows,Without duplicates
+K1 P2 evasion,"Host actions, ε = 0.2",6.5 ± 1.5,7.4 ± 1.9
+K1 P2 evasion,"Host actions, ε = 1.0",17.7 ± 1.8,18.0 ± 2.6
+K1 P2 evasion,"Host actions, ε = 2.0",22.5 ± 2.6,23.7 ± 3.1
+K1 P2 evasion,"Feature-space PGD, *L*~∞~ = 0.05",69.6 ± 2.5,67.1 ± 3.2
+K1 conditional transfer,"Host actions, ε = 0.2",66.1 ± 8.5,69.0 ± 8.4
+K1 conditional transfer,"Host actions, ε = 1.0",63.6 ± 3.4,65.7 ± 5.0
+K1 conditional transfer,"Host actions, ε = 2.0",62.8 ± 4.1,64.3 ± 5.9
+K2 conditional transfer,"Host actions, ε = 0.2",6.5 ± 3.7,8.5 ± 4.6
+K2 conditional transfer,"Host actions, ε = 1.0",8.7 ± 2.8,9.5 ± 3.5
+K2 conditional transfer,"Host actions, ε = 2.0",12.7 ± 3.6,11.9 ± 3.2
+K2 conditional transfer,"Feature-space PGD, *L*~∞~ = 0.05",57.2 ± 3.2,58.4 ± 3.7
+"RF − XGBoost, K1 P2 (MLP surrogate)","Host actions, ε = 1.0",24.4 ± 4.7,26.5 ± 7.6

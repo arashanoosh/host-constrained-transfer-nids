@@ -1,0 +1,14 @@
+"# Table XIV. Conditional transfer within (K1) and across (K2) datasets, mean ± SD over ten seeds (%), for host actions at ε = 1.0 and feature-space PGD at *L*~∞~ = 0.05. Fig. 3 shows the host-action columns."
+Surrogate → Target,"K1, host actions","K2, host actions","K1, PGD","K2, PGD"
+MLP → XGBoost,23.7 ± 10.2,7.0 ± 5.9,95.9 ± 1.6,82.5 ± 10.5
+MLP → RF,86.3 ± 7.8,20.3 ± 10.1,99.9 ± 0.2,98.9 ± 1.1
+MLP → MLP,100.0 ± 0.0,5.2 ± 5.4,100.0 ± 0.0,40.4 ± 13.1
+MLP → 1D-CNN,23.7 ± 8.8,7.3 ± 6.5,35.4 ± 8.1,46.4 ± 5.8
+1D-CNN → XGBoost,28.2 ± 16.0,5.0 ± 4.9,76.9 ± 9.3,58.8 ± 10.3
+1D-CNN → RF,77.4 ± 10.2,14.5 ± 10.4,89.5 ± 6.9,91.0 ± 4.4
+1D-CNN → MLP,61.9 ± 12.3,4.5 ± 5.4,46.9 ± 11.2,13.9 ± 9.4
+1D-CNN → 1D-CNN,100.0 ± 0.0,4.7 ± 7.4,100.0 ± 0.0,11.5 ± 5.0
+Ensemble → XGBoost,31.6 ± 11.7,4.7 ± 5.6,95.6 ± 3.5,73.7 ± 10.3
+Ensemble → RF,90.7 ± 6.4,18.0 ± 11.4,99.1 ± 1.9,98.7 ± 0.7
+Ensemble → MLP,93.9 ± 5.3,7.1 ± 6.9,98.4 ± 2.3,39.6 ± 8.7
+Ensemble → 1D-CNN,63.6 ± 19.1,4.4 ± 3.0,78.3 ± 7.6,41.5 ± 4.5
